@@ -30,7 +30,7 @@
 
 ```
 * ### Development Process
-  * Design new/update (https://github.com/Azure/SONiC/wiki/Design-Guidelines)
+  * Design: create new/update existing document (https://github.com/Azure/SONiC/wiki/Design-Guidelines)
   * Design review (community meeting?)
   * Coding/Testing/Debugging (see [Testing](#testing) chapter)
   * Contributing
